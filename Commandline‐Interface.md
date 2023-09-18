@@ -74,19 +74,19 @@ Example:
 lasergraph-timecode-importer --start-entry 50
 ```
 
-## Full Example
+## Examples
 
-Import just the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50):
+* Import just the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50):
 ```bash
 lasergraph-timecode-importer --address 10.0.0.50 --csv /path/to/file.csv
 ```
 
-Import the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50) and create the corresponding entries:
+* Import the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50) and create the corresponding entries:
 ```bash
 lasergraph-timecode-importer --address 10.0.0.50 --csv /path/to/file.csv --create-entry
 ```
 
-Import the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50) and create the corresponding entries, starting with entry 50:
+* Import the timestamps to from the csv-file (/path/to/file.csv) to the target lasergraph (10.0.0.50) and create the corresponding entries, starting with entry 50:
 ```bash
 lasergraph-timecode-importer --address 10.0.0.50 --csv /path/to/file.csv --create-entry --start-entry 50
 ```
