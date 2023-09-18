@@ -4,7 +4,7 @@
 * [[Pre‐built binaries]]
 
 ## Usage
-[[Commandline‐Interface]]
+* [[Commandline‐Interface]]
 
 ## 3rd party tools
 * [[Reaper]]
