@@ -10,3 +10,10 @@ This allows one to use e.g. a prepared csv-file, which is generated from an audi
 * Import entries to trickfilm (optional)
 * Set start number for first entry (optional)
 * Import from CSV file
+
+## Issues
+
+Please report any bugs or suggestions directly via [Github Issues](https://github.com/laser-zentrale-de/lasergraph-timecode-importer/issues).
+
+Feel free to submit feature requests!
+
