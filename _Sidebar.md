@@ -1,6 +1,6 @@
 # [[Home]]
 ## Download
-[[Pre-built binaries]]
+[[Pre‐built binaries]]
 
 ## Usage
 
