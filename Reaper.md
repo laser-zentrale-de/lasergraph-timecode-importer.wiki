@@ -44,7 +44,7 @@ I suggest to set markers only when the track is paused so you can be more precis
 1. Click on **Export regions/markers**
 1. Select a filepath and a filename for your csv-export
 
-You can now use this csv-file to import it with the lasergraph-timecode-importer.
+You can now use this csv-file to import it to the lasergraph-timecode-importer.
 
 #### Notes
 * It is not possible to export only selected markers
