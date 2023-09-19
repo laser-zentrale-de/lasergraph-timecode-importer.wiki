@@ -1,9 +1,9 @@
 ## Description
 
 Reaper is a complete digital audio production application.<br>
-You can use Reaper 60 days for free to evaluate it's features.
+You can use Reaper 60 days for free to use it's features.
 
-We can use Reaper to set exact timestamps on the timeline and extract the markers to a csv-file.
+You can use Reaper to set exact timestamps on the timeline and extract the markers to a csv-file.
 
 ## Prerequisites
 
