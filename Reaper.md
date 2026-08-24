@@ -14,7 +14,7 @@ It is important to change some settings to our needs.
 1. At the top menu click on **File** 
 1. Open the **Project settings**
 1. Navigate to **Video**
-1. Set the **Frame rate** to **24**
+1. Set the **Frame rate** to **25**
 
 ### Time Units
 
